@@ -121,7 +121,7 @@ function applyDataBindings(dataObj) {
         if (data.app_settings.background_color) {
             document.body.style.backgroundColor = data.app_settings.background_color;
         }
-        if (false) {
+        if (data.app_settings.toggle_prices === false) {
              document.documentElement.style.setProperty('--price-display', 'none');
              document.querySelectorAll('.item-price, .multi-price, .pizza-price, .salad-price, .pizza-sizes, .salad-header-sizes, .meatball-price, .d-vals, .ac-vals, .byo-prices').forEach(el => {
                  el.style.display = 'none';

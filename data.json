@@ -18,6 +18,11 @@
         "type": "color",
         "label": "Background Color",
         "value": "#000000"
+      },
+      "toggle_prices": {
+        "type": "boolean",
+        "label": "Toggle Prices",
+        "value": true
       }
     },
     "appetizers": {
