@@ -1,0 +1,458 @@
+{
+  "app_settings": {
+    "rotation_interval": 15,
+    "primary_color": "#e31837",
+    "background_color": "#000000",
+    "toggle_prices": true
+  },
+  "appetizers": [
+    {
+      "name": "TOASTED RAVIOLI",
+      "is_favorite": true,
+      "description": "With a side of meat sauce",
+      "price": "",
+      "multi_price_1": "(8) 8.05",
+      "multi_price_2": "(24) 22.80",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "GARLIC CHEESE BREAD",
+      "is_favorite": true,
+      "description": "",
+      "price": "4.70",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "PROVEL BITES",
+      "is_favorite": true,
+      "description": "With a side of meat sauce",
+      "price": "",
+      "multi_price_1": "(8) 0.00",
+      "multi_price_2": "(16) 8.00",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "IMO FRIES",
+      "is_favorite": false,
+      "description": "",
+      "price": "4.45",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "MOZZARELLA STICKS",
+      "is_favorite": false,
+      "description": "With a side of meat sauce",
+      "price": "",
+      "multi_price_1": "(8) 8.00",
+      "multi_price_2": "(24) 22.80",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "BREAD BITES",
+      "is_favorite": false,
+      "description": "With a side of meat sauce",
+      "price": "",
+      "multi_price_1": "(8) 0.00",
+      "multi_price_2": "(6) 4.45",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "wings": [
+    {
+      "name": "BONELESS WINGS",
+      "is_favorite": false,
+      "description": "Hot, BBQ, Sweet & Tangy, Golden BBQ, Red Hot Riplets dry\n                    rub, or Plain",
+      "price": "",
+      "multi_price_1": "(8) 10.20",
+      "multi_price_2": "(24) 28.30",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CHICKEN WINGS",
+      "is_favorite": false,
+      "description": "Hot, BBQ, Sweet & Tangy, Golden BBQ, Red Hot Riplets dry\n                    rub, or Plain",
+      "price": "",
+      "multi_price_1": "(8) 12.35",
+      "multi_price_2": "(24) 33.95",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CHICKEN TENDERS",
+      "is_favorite": false,
+      "description": "",
+      "price": "",
+      "multi_price_1": "(4) 8.59",
+      "multi_price_2": "(12) 24.95",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "pizzas": [
+    {
+      "name": "DELUXE",
+      "is_favorite": true,
+      "description": "Sausage, bacon, mushroom, onion, & green pepper",
+      "price": "",
+      "multi_price_1": "14.20",
+      "multi_price_2": "18.85",
+      "multi_price_3": "23.05",
+      "multi_price_4": "27.05"
+    },
+    {
+      "name": "ALL MEAT",
+      "is_favorite": false,
+      "description": "Sausage, Canadian bacon, bacon, & pepperoni",
+      "price": "",
+      "multi_price_1": "14.20",
+      "multi_price_2": "18.85",
+      "multi_price_3": "23.05",
+      "multi_price_4": "27.05"
+    },
+    {
+      "name": "SWEET HEAT",
+      "is_favorite": false,
+      "description": "Chicken, onion, bacon, and sweet & tangy sauce",
+      "price": "",
+      "multi_price_1": "13.99",
+      "multi_price_2": "17.99",
+      "multi_price_3": "21.99",
+      "multi_price_4": "25.99"
+    },
+    {
+      "name": "VEGGIE",
+      "is_favorite": false,
+      "description": "Mushroom, onion, green pepper, black olive, & tomato",
+      "price": "",
+      "multi_price_1": "14.20",
+      "multi_price_2": "18.80",
+      "multi_price_3": "23.05",
+      "multi_price_4": "27.05"
+    },
+    {
+      "name": "BBQ CHICKEN",
+      "is_favorite": false,
+      "description": "BBQ sauce, chicken, & onion",
+      "price": "",
+      "multi_price_1": "11.90",
+      "multi_price_2": "15.70",
+      "multi_price_3": "19.40",
+      "multi_price_4": "22.70"
+    },
+    {
+      "name": "CHEESE",
+      "is_favorite": false,
+      "description": "Covered in Provel cheese",
+      "price": "",
+      "multi_price_1": "10.45",
+      "multi_price_2": "13.70",
+      "multi_price_3": "16.95",
+      "multi_price_4": "19.90"
+    }
+  ],
+  "crunchimos": [
+    {
+      "name": "CHICKEN BACON RANCH",
+      "is_favorite": false,
+      "description": "Chicken, bacon, ranch & Provel cheese",
+      "price": "",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "DOUBLE PEPPERONI",
+      "is_favorite": false,
+      "description": "Loads of pepperoni, pizza sauce & Provel cheese",
+      "price": "",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "BUFFALO CHICKEN",
+      "is_favorite": true,
+      "description": "Buffalo chicken, red onion, ranch & Provel cheese",
+      "price": "",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "sandwiches": [
+    {
+      "name": "IMO'S EXTRA SPECIAL",
+      "is_favorite": true,
+      "description": "Roast beef, ham, salami, cheese, lettuce, tomato, pickle &\n                    dressing",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "TURKEY CLUB",
+      "is_favorite": false,
+      "description": "Turkey, bacon, cheese, lettuce, tomato & dressing",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "ROAST BEEF & CHEESE",
+      "is_favorite": false,
+      "description": "With pickles & pepperoncini peppers",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "MEATBALL & CHEESE",
+      "is_favorite": false,
+      "description": "",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "HAM & CHEESE",
+      "is_favorite": false,
+      "description": "",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CRISPY CHICKEN CLUB",
+      "is_favorite": false,
+      "description": "Chicken tenders, cheese, bacon, lettuce, tomato & ranch\n                    dressing",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "B.L.T.",
+      "is_favorite": false,
+      "description": "Bacon, lettuce, tomato, cheese, & dressing",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "SALAMI & CHEESE",
+      "is_favorite": false,
+      "description": "",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "salads": [
+    {
+      "name": "HOUSE",
+      "is_favorite": false,
+      "description": "",
+      "price": "",
+      "multi_price_1": "4.45",
+      "multi_price_2": "6.55",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CHEF",
+      "is_favorite": true,
+      "description": "Salami, ham, roast beef, Provel cheese, & egg",
+      "price": "",
+      "multi_price_1": "6.25",
+      "multi_price_2": "9.40",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CAESAR SALAD",
+      "is_favorite": false,
+      "description": "Romaine, shredded parmesan, & croutons",
+      "price": "",
+      "multi_price_1": "4.95",
+      "multi_price_2": "7.30",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "DELUXE",
+      "is_favorite": false,
+      "description": "Pepperoni, black olives, & Provel cheese",
+      "price": "",
+      "multi_price_1": "5.20",
+      "multi_price_2": "8.35",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "pastas": [
+    {
+      "name": "BAKED LASAGNA",
+      "is_favorite": true,
+      "description": "",
+      "price": "9.95",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "BAKED SPAGHETTI",
+      "is_favorite": false,
+      "description": "Baked pasta with meat sauce and melted cheese",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "BAKED MOSTACCIOLI",
+      "is_favorite": false,
+      "description": "",
+      "price": "9.40",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "desserts": [
+    {
+      "name": "GOOEY BUTTER CAKE",
+      "is_favorite": true,
+      "description": "",
+      "price": "4.95",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CINNIMOS",
+      "is_favorite": false,
+      "description": "",
+      "price": "4.70",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "CHEESECAKE",
+      "is_favorite": false,
+      "description": "",
+      "price": "4.15",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    },
+    {
+      "name": "BROWNIE",
+      "is_favorite": false,
+      "description": "",
+      "price": "4.95",
+      "multi_price_1": "",
+      "multi_price_2": "",
+      "multi_price_3": "",
+      "multi_price_4": ""
+    }
+  ],
+  "drinks": {
+    "sizes": [
+      "Med",
+      "32oz",
+      "20oz",
+      "2L"
+    ],
+    "fountain": {
+      "name": "FOUNTAIN",
+      "price_1": "2.35",
+      "price_2": "2.55"
+    },
+    "bottled": {
+      "name": "BOTTLED",
+      "price_1": "2.60",
+      "price_2": "3.95"
+    }
+  },
+  "byo_pizza": {
+    "sizes": [
+      "10\"",
+      "12\"",
+      "14\"",
+      "16\""
+    ],
+    "base_prices": [
+      "10.45",
+      "13.70",
+      "16.95",
+      "19.90"
+    ],
+    "additional_topping_prices": [
+      "1.55",
+      "2.00",
+      "2.40",
+      "2.80"
+    ],
+    "cauliflower_crust_price": "+3.00",
+    "toppings_col1": [
+      "SAUSAGE",
+      "HAMBURGER",
+      "CHICKEN",
+      "BACON",
+      "PEPPERONI"
+    ],
+    "toppings_col2": [
+      "CANADIAN BACON",
+      "ONION",
+      "PEPPERONCINI",
+      "MUSHROOM"
+    ],
+    "toppings_col3": [
+      "GREEN PEPPER",
+      "TOMATO",
+      "JALAPENO",
+      "BANANA PEPPER"
+    ],
+    "toppings_col4": [
+      "ANCHOVY",
+      "BLACK OLIVE",
+      "PINEAPPLE",
+      "EXTRA CHEESE"
+    ]
+  }
+}
