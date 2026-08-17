@@ -1,0 +1,15 @@
+{
+  "name": "aigen-1786993888008",
+  "version": "1.0.0",
+  "description": "aigen",
+  "main": "fix-brownie.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
