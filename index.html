@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="manifest" href="./manifest.json" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Menu Board</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="menu-container">
+      <!-- PAGE 1 -->
+      <div class="menu-page" id="page1">
+        <div class="grid-layout-p1">
+          <!-- Column 1 -->
+          <div class="col-left" style="grid-row: 1 / span 2">
+            <div class="section-box">
+              <div class="section-header">APPETIZERS</div>
+              <div class="section-content">
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">TOASTED RAVIOLI</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">With a side of meat sauce</div>
+                  <div class="item-price multi-price">
+                    <span>(8) 8.05</span><span>(24) 22.80</span>
+                  </div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">GARLIC CHEESE BREAD</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-price"><span>4.70</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">PROVEL BITES</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">With a side of meat sauce</div>
+                  <div class="item-price multi-price">
+                    <span style="visibility: hidden">(8) 0.00</span
+                    ><span>(16) 8.00</span>
+                  </div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">IMO FRIES</span>
+                  </div>
+                  <div class="item-price"><span>4.45</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">MOZZARELLA STICKS</span>
+                  </div>
+                  <div class="item-desc">With a side of meat sauce</div>
+                  <div class="item-price multi-price">
+                    <span>(8) 8.00</span><span>(24) 22.80</span>
+                  </div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BREAD BITES</span>
+                  </div>
+                  <div class="item-desc">With a side of meat sauce</div>
+                  <div class="item-price multi-price">
+                    <span style="visibility: hidden">(8) 0.00</span
+                    ><span>(6) 4.45</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-box mt-2">
+              <div class="section-header">WINGS & TENDERS</div>
+              <div class="section-content">
+                <div class="item-subtitle">
+                  SERVED WITH A SIDE OF DIPPING SAUCE
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BONELESS WINGS</span>
+                  </div>
+                  <div class="item-desc">
+                    Hot, BBQ, Sweet & Tangy, Golden BBQ, Red Hot Riplets dry
+                    rub, or Plain
+                  </div>
+                  <div class="item-price multi-price">
+                    <span>(8) 10.20</span><span>(24) 28.30</span>
+                  </div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">CHICKEN WINGS</span>
+                  </div>
+                  <div class="item-desc">
+                    Hot, BBQ, Sweet & Tangy, Golden BBQ, Red Hot Riplets dry
+                    rub, or Plain
+                  </div>
+                  <div class="item-price multi-price">
+                    <span>(8) 12.35</span><span>(24) 33.95</span>
+                  </div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">CHICKEN TENDERS</span>
+                  </div>
+                  <div class="item-price multi-price">
+                    <span>(4) 8.59</span><span>(12) 24.95</span>
+                  </div>
+                </div>
+                <div class="menu-image mt-1">
+                  <img
+                    src="https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/n8n_continue%2Faigen-1786986665367%2Fassets%2Fchicken_wings_board-1786989782919.png"
+                    alt="Chicken Wings"
+                    style="
+                      width: 100%;
+                      max-width: 250px;
+                      display: block;
+                      margin: 0 auto;
+                    "
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 (Middle) -->
+          <div class="col-mid">
+            <div class="section-box">
+              <div class="section-header">PIZZAS</div>
+              <div class="section-content">
+                <div class="pizza-header-row">
+                  <span class="pizza-sizes">
+                    <span>10"</span><span>12"</span><span>14"</span
+                    ><span>16"</span>
+                  </span>
+                </div>
+
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">DELUXE</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">
+                    Sausage, bacon, mushroom, onion, & green pepper
+                  </div>
+                  <div class="item-price pizza-price">
+                    <span>14.20</span><span>18.85</span><span>23.05</span
+                    ><span>27.05</span>
+                  </div>
+                </div>
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">ALL MEAT</span>
+                  </div>
+                  <div class="item-desc">
+                    Sausage, Canadian bacon, bacon, & pepperoni
+                  </div>
+                  <div class="item-price pizza-price">
+                    <span>14.20</span><span>18.85</span><span>23.05</span
+                    ><span>27.05</span>
+                  </div>
+                </div>
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">SWEET HEAT</span>
+                  </div>
+                  <div class="item-desc">
+                    Chicken, onion, bacon, and sweet & tangy sauce
+                  </div>
+                  <div class="item-price pizza-price">
+                    <span>13.99</span><span>17.99</span><span>21.99</span
+                    ><span>25.99</span>
+                  </div>
+                </div>
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">VEGGIE</span>
+                  </div>
+                  <div class="item-desc">
+                    Mushroom, onion, green pepper, black olive, & tomato
+                  </div>
+                  <div class="item-price pizza-price">
+                    <span>14.20</span><span>18.80</span><span>23.05</span
+                    ><span>27.05</span>
+                  </div>
+                </div>
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">BBQ CHICKEN</span>
+                  </div>
+                  <div class="item-desc">BBQ sauce, chicken, & onion</div>
+                  <div class="item-price pizza-price">
+                    <span>11.90</span><span>15.70</span><span>19.40</span
+                    ><span>22.70</span>
+                  </div>
+                </div>
+                <div class="menu-item pizza-item">
+                  <div class="item-main">
+                    <span class="item-name">CHEESE</span>
+                  </div>
+                  <div class="item-desc">Covered in Provel cheese</div>
+                  <div class="item-price pizza-price">
+                    <span>10.45</span><span>13.70</span><span>16.95</span
+                    ><span>19.90</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 (Right) -->
+          <div class="col-right">
+            <div class="section-box">
+              <div class="section-header">CRUNCHIMOS</div>
+              <div class="section-content">
+                <div class="item-subtitle">
+                  SERVED WITH A SIDE OF DIPPING SAUCE
+                </div>
+                <div class="menu-item">
+                  <div class="item-main">
+                    <span class="item-name">CHICKEN BACON RANCH</span>
+                  </div>
+                  <div class="item-desc">
+                    Chicken, bacon, ranch & Provel cheese
+                  </div>
+                </div>
+                <div class="menu-item">
+                  <div class="item-main">
+                    <span class="item-name">DOUBLE PEPPERONI</span>
+                  </div>
+                  <div class="item-desc">
+                    Loads of pepperoni, pizza sauce & Provel cheese
+                  </div>
+                </div>
+                <div class="menu-item">
+                  <div class="item-main">
+                    <span class="item-name">BUFFALO CHICKEN</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">
+                    Buffalo chicken, red onion, ranch & Provel cheese
+                  </div>
+                </div>
+                <div class="menu-image mt-2" style="text-align: center">
+                  <img
+                    src="https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/n8n_continue%2Faigen-1786986665367%2Fassets%2Fcrunchimos-1786989892091.png"
+                    alt="Crunchimos"
+                    style="width: 100%; max-width: 250px; display: inline-block"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="byo-container" style="grid-column: 2 / 4; grid-row: 2">
+            <div class="byo-box mt-2" style="background: #fff">
+              <div class="byo-title-col">BUILD<br />YOUR<br />OWN</div>
+              <div class="byo-pizza-col">
+                <div class="byo-section-title">PIZZA</div>
+                <div class="pizza-header-row" style="margin-bottom: 0.2vw">
+                  <span class="pizza-sizes" style="width: 60%">
+                    <span>10"</span><span>12"</span><span>14"</span
+                    ><span>16"</span>
+                  </span>
+                </div>
+                <div class="byo-row">
+                  <span class="byo-name">1 TOPPING PIZZA</span>
+                  <span class="byo-prices">
+                    <span>10.45</span><span>13.70</span><span>16.95</span
+                    ><span>19.90</span>
+                  </span>
+                </div>
+                <div class="byo-row">
+                  <span class="byo-name">ADDITIONAL TOPPINGS</span>
+                  <span class="byo-prices">
+                    <span>1.55</span><span>2.00</span><span>2.40</span
+                    ><span>2.80</span>
+                  </span>
+                </div>
+                <div class="byo-row">
+                  <span class="byo-name green-text">
+                    CAULIFLOWER CRUST*<br />
+                    <span
+                      style="
+                        font-size: 0.75vw;
+                        color: #333;
+                        font-weight: normal;
+                      "
+                      >(AVAILABLE IN 10" ONLY)</span
+                    >
+                  </span>
+                  <span class="byo-prices">
+                    <span>+3.00</span><span></span><span></span><span></span>
+                  </span>
+                </div>
+                <div class="toppings-title">TOPPINGS</div>
+                <div class="toppings-grid">
+                  <div>
+                    SAUSAGE<br />HAMBURGER<br />CHICKEN<br />BACON<br />PEPPERONI
+                  </div>
+                  <div>
+                    CANADIAN BACON<br />ONION<br />PEPPERONCINI<br />MUSHROOM
+                  </div>
+                  <div>
+                    GREEN PEPPER<br />TOMATO<br />JALAPENO<br />BANANA PEPPER
+                  </div>
+                  <div>
+                    ANCHOVY<br />BLACK OLIVE<br />PINEAPPLE<br />EXTRA CHEESE
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 2 -->
+      <div class="menu-page" id="page2" style="display: none">
+        <div class="grid-layout-p2">
+          <!-- Column 1 -->
+          <div class="col-left">
+            <div class="section-box">
+              <div class="section-header">SANDWICHES</div>
+              <div class="section-content">
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">IMO'S EXTRA SPECIAL</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">
+                    Roast beef, ham, salami, cheese, lettuce, tomato, pickle &
+                    dressing
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">TURKEY CLUB</span>
+                  </div>
+                  <div class="item-desc">
+                    Turkey, bacon, cheese, lettuce, tomato & dressing
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">ROAST BEEF & CHEESE</span>
+                  </div>
+                  <div class="item-desc">
+                    With pickles & pepperoncini peppers
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">MEATBALL & CHEESE</span>
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">HAM & CHEESE</span>
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">CRISPY CHICKEN CLUB</span>
+                  </div>
+                  <div class="item-desc">
+                    Chicken tenders, cheese, bacon, lettuce, tomato & ranch
+                    dressing
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">B.L.T.</span>
+                  </div>
+                  <div class="item-desc">
+                    Bacon, lettuce, tomato, cheese, & dressing
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">SALAMI & CHEESE</span>
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="drinks-box mt-2">
+              <div class="section-header">DRINKS</div>
+              <div class="drinks-content">
+                <div class="drinks-logo">
+                  <div class="pepsi-circle">PEPSI</div>
+                </div>
+                <div class="drinks-pricing">
+                  <div class="drinks-sizes">
+                    <span>Med</span>
+                    <span>32oz</span>
+                  </div>
+                  <div class="drinks-row">
+                    <span class="drink-name">FOUNTAIN</span>
+                    <span class="d-vals"
+                      ><span>2.35</span><span>2.55</span></span
+                    >
+                  </div>
+                  <div class="drinks-sizes mt-1">
+                    <span>20oz</span>
+                    <span>2L</span>
+                  </div>
+                  <div class="drinks-row">
+                    <span class="drink-name">BOTTLED</span>
+                    <span class="d-vals"
+                      ><span>2.60</span><span>3.95</span></span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 (Middle) -->
+          <div class="col-mid">
+            <div class="section-box">
+              <div class="section-header">SALADS</div>
+              <div class="section-content">
+                <div class="pizza-header-row salad-header">
+                  <span class="salad-header-sizes">
+                    <span>HALF</span><span>WHOLE</span>
+                  </span>
+                </div>
+
+                <div class="menu-item salad-item single-line">
+                  <div class="item-main">
+                    <span class="item-name">HOUSE</span>
+                  </div>
+                  <div class="item-price salad-price">
+                    <span>4.45</span><span>6.55</span>
+                  </div>
+                </div>
+                <div class="menu-item salad-item">
+                  <div class="item-main">
+                    <span class="item-name">CHEF</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-desc">
+                    Salami, ham, roast beef, Provel cheese, & egg
+                  </div>
+                  <div class="item-price salad-price">
+                    <span>6.25</span><span>9.40</span>
+                  </div>
+                </div>
+                <div class="menu-item salad-item">
+                  <div class="item-main">
+                    <span class="item-name">CAESAR SALAD</span>
+                  </div>
+                  <div class="item-desc">
+                    Romaine, shredded parmesan, & croutons
+                  </div>
+                  <div class="item-price salad-price">
+                    <span>4.95</span><span>7.30</span>
+                  </div>
+                </div>
+                <div class="menu-item salad-item">
+                  <div class="item-main">
+                    <span class="item-name">DELUXE</span>
+                  </div>
+                  <div class="item-desc">
+                    Pepperoni, black olives, & Provel cheese
+                  </div>
+                  <div class="item-price salad-price">
+                    <span>5.20</span><span>8.35</span>
+                  </div>
+                </div>
+
+                <div class="add-chicken-row mt-2">
+                  <div class="add-c-title red-text">ADD CHICKEN</div>
+                  <div class="add-c-prices">
+                    <span class="ac-type">GRILLED</span>
+                    <span class="ac-vals"
+                      ><span>1.00</span><span>2.00</span></span
+                    >
+                  </div>
+                </div>
+                <div class="add-chicken-row" style="margin-top: 0.2vw">
+                  <div class="add-c-title"></div>
+                  <div class="add-c-prices">
+                    <span class="ac-type">CRISPY</span>
+                    <span class="ac-vals"
+                      ><span>1.50</span><span>3.00</span></span
+                    >
+                  </div>
+                </div>
+
+                <div class="d-title red-text mt-2">
+                  DRESSINGS & DIPPING SAUCES
+                </div>
+                <div class="d-grid mt-1">
+                  <div>
+                    IMO'S ITALIAN<br />IMO'S VINAIGRETTE<br />IMO'S CREAMY
+                    GARLIC
+                  </div>
+                  <div>RANCH<br />BLUE CHEESE<br />HONEY MUSTARD</div>
+                  <div>CAESAR<br />FRENCH<br />IMO'S SWEET & TANGY SAUCE</div>
+                </div>
+
+                <div class="red-text font-bold mt-2" style="font-size: 0.9vw">
+                  EXTRAS STARTING AT .75
+                </div>
+
+                <div class="menu-image mt-2" style="text-align: center">
+                  <img
+                    src="https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/n8n_continue%2Faigen-1786986665367%2Fassets%2Fsub_sandwich-1786989838459.png"
+                    alt="Sub Sandwich and Salad"
+                    style="width: 100%; max-width: 320px; display: inline-block"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 (Right) -->
+          <div class="col-right">
+            <div class="section-box">
+              <div class="section-header">PASTAS</div>
+              <div class="section-content">
+                <div class="item-subtitle" style="font-size: 0.7vw">
+                  SERVED WITH A HALF ORDER OF GARLIC BREAD.<br />
+                  UPGRADE TO GARLIC CHEESE BREAD FOR .55
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BAKED LASAGNA</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-price"><span>9.95</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BAKED SPAGHETTI</span>
+                  </div>
+                  <div class="item-desc">
+                    Baked pasta with meat sauce and melted cheese
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BAKED MOSTACCIOLI</span>
+                  </div>
+                  <div class="item-price"><span>9.40</span></div>
+                </div>
+
+                <div class="pasta-meatballs mt-2">
+                  <div class="red-text font-bold" style="font-size: 0.9vw">
+                    ADD HOMEMADE MEATBALLS
+                    <span class="pasta-desc mt-1"
+                      >Baked pasta with meat sauce and melted cheese</span
+                    >
+                  </div>
+                  <div class="meatball-price font-bold">(2) 2.99</div>
+                </div>
+
+                <div class="menu-image mt-2" style="text-align: center">
+                  <img
+                    src="https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/n8n_continue%2Faigen-1786986665367%2Fassets%2Fbaked_pasta-1786989906587.png"
+                    alt="Baked Pasta"
+                    style="width: 100%; max-width: 220px; display: inline-block"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="section-box mt-2">
+              <div class="section-header">DESSERTS</div>
+              <div class="section-content">
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">GOOEY BUTTER CAKE</span>
+                    <span class="badge">FAVORITE</span>
+                  </div>
+                  <div class="item-price"><span>4.95</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">CINNIMOS</span>
+                  </div>
+                  <div class="item-price"><span>4.70</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">CHEESECAKE</span>
+                  </div>
+                  <div class="item-price"><span>4.15</span></div>
+                </div>
+                <div class="menu-item center-price">
+                  <div class="item-main">
+                    <span class="item-name">BROWNIE</span>
+                  </div>
+                  <div class="item-price"><span>4.95</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker
+            .register("./sw.js")
+            .then(function (reg) {
+              console.log("[PWA] SW registered:", reg.scope);
+            })
+            .catch(function (err) {
+              console.warn("[PWA] SW registration failed:", err);
+            });
+        });
+      }
+    </script>
+    <!-- skoop-prefetch -->
+    <script src="./skoop-prefetch.js" defer></script>
+  </body>
+</html>
